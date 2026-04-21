@@ -2,6 +2,7 @@ import matplotlib
 import matplotlib.pyplot as plt
 import pandas as pd
 import networkx as nx
+import numpy as np
 matplotlib.use("Agg")
 
 from flask import Flask, render_template, request
@@ -307,8 +308,8 @@ def index():
     total_km = sum(data["km"] for _, _, data in G.edges(data=True))
     total_mile = sum(data["mile"] for _, _, data in G.edges(data=True))
 
-    avg_km = total_km / G.number_of_edges()
-    avg_mile = total_mile / G.number_of_edges()
+    avg_km = np.mean([data["km"] for _, _, data in G.edges(data=True)])
+    avg_mile = np.mean([data["mile"] for _, _, data in G.edges(data=True)])
 
     print("Total km:", total_km)
     print("Total mile:", total_mile)
