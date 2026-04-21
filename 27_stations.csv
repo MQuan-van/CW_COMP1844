@@ -1,0 +1,34 @@
+station_code,station_name,line,x,y,is_interchange
+
+EW25,Chinese Garden,EWL,1,19,0
+EW24,Jurong East,EWL,7,19,0
+EW23,Clementi,EWL,15,19,0
+EW22,Dover,EWL,21,19,0
+EW21,Buona Vista,EWL,25,19,1
+
+NS1,Jurong East,NSL,7,19,1
+NS2,Bukit Batok,NSL,7,25,0
+NS3,Bukit Gombak,NSL,7,29,0
+NS4,Choa Chu Kang,NSL,7,34,0
+NS5,Yew Tee,NSL,7,38,0
+
+DT8,Tan Kah Kee,DTL,24,27,0
+DT9,Botanic Gardens,DTL,28,27,1
+DT10,Stevens,DTL,32,27,1
+DT11,Newton,DTL,36,24,0
+DT12,Little India,DTL,40,21,0
+
+TE8,Upper Thomson,TEL,32,37,0
+TE9,Caldecott,TEL,32,32,1
+TE11,Stevens,TEL,32,27,1
+TE12,Napier,TEL,32,24,0
+TE13,Orchard Boulevard,TEL,32,21,0
+
+CC22,Bouna Vista,CCL,25,19,1
+CC21,Holland Village,CCL,26,22,0
+CC20,Farrer Road,CCL,27,25,0
+CC19,Botanic Gardens,CCL,28,27,1
+CC17,Caldecott,CCL,32,32,1
+
+
+    

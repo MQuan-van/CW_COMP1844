@@ -1,0 +1,133 @@
+<h1>MTR MAP</h1>
+
+<div class="controls">
+    <a href="/?unit=km">
+        <button class="btn">Show with KM</button>
+    </a>
+    <a href="/?unit=mile">
+        <button class="btn">Show with Mile</button>
+    </a>
+</div>
+
+<div class="stats-container">
+    <div class="stat-card">
+        <h3>Total Distance</h3>
+        <p class="main-value">{{ total_km }} <span>km</span></p>
+        <p class="sub-value">{{ total_mile }} mile</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Average Distance</h3>
+        <p class="main-value">{{ avg_km }} <span>km</span></p>
+        <p class="sub-value">{{ avg_mile }} mile</p>
+    </div>
+</div>
+
+
+<div class="map-container">
+    <img src="{{ url_for('static', filename='map.png') }}" />
+</div>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: linear-gradient(135deg, #f5f7fa, #e4ecf7);
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 30px;
+        font-size: 36px;
+        font-weight: 700;
+        color: #222;
+        letter-spacing: 1px;
+    }
+
+    .controls {
+        margin-top: 15px;
+        margin-bottom: 20px;
+    }
+
+    .btn {
+    padding: 12px 24px;
+    margin: 8px;
+    border: none;
+    border-radius: 999px; /* bo tròn full */
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    color: white;
+
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    transition: all 0.3s ease;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+    .btn:hover {
+        transform: translateY(-2px) scale(1.05);
+        box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    }
+
+    .btn:active {
+        transform: scale(0.95);
+    }
+
+    .map-container {
+        margin: 40px 60px;
+        width: 85%;
+        margin: 0 auto 40px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    img {
+        width: 100%;
+        border-radius: 12px;
+    }
+    .stats-container {
+    display: flex;
+    gap: 40px;
+    margin-top: 25px;
+    }
+
+    .stat-card {
+        flex: 1;
+        background: white;
+        border-radius: 12px;
+        padding: 20px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        transition: 0.2s;
+    }
+
+    .stat-card:hover {
+        transform: translateY(-3px);
+    }
+
+    .stat-card h3 {
+        font-size: 16px;
+        color: #080707;
+        margin-bottom: 10px;
+    }
+
+    .main-value {
+        font-size: 28px;
+        font-weight: bold;
+        color: #080707;
+    }
+
+    .main-value span {
+        font-size: 14px;
+        color: #888;
+    }
+
+    .sub-value {
+        margin-top: 5px;
+        font-size: 14px;
+        color: #888;
+    }
+</style>
