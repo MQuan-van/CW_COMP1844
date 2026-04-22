@@ -12,17 +12,18 @@
 <div class="stats-container">
     <div class="stat-card">
         <h3>Total Distance</h3>
-        <p class="main-value">{{ total_km }} <span>km</span></p>
-        <p class="sub-value">{{ total_mile }} mile</p>
+        <p class="main-value">
+            {{ total }} <span>{{ unit }}</span>
+        </p>
     </div>
 
     <div class="stat-card">
         <h3>Average Distance</h3>
-        <p class="main-value">{{ avg_km }} <span>km</span></p>
-        <p class="sub-value">{{ avg_mile }} mile</p>
+        <p class="main-value">
+            {{ avg }} <span>{{ unit }}</span>
+        </p>
     </div>
 </div>
-
 
 <div class="map-container">
     <img src="{{ url_for('static', filename='map.png') }}" />

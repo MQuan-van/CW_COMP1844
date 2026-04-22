@@ -338,11 +338,24 @@ def index():
     plt.savefig("static/map.png")
     plt.close()
 
-    return render_template("index.html",
-        total_km=round(total_km, 2),
-        total_mile=round(total_mile, 2),
-        avg_km=round(avg_km, 2),
-        avg_mile=round(avg_mile, 2)
+    # return render_template("index.html",
+    #     total_km=round(total_km, 2),
+    #     total_mile=round(total_mile, 2),
+    #     avg_km=round(avg_km, 2),
+    #     avg_mile=round(avg_mile, 2)
+    # )
+    if unit == "mile":
+        total = total_mile
+        avg = avg_mile
+    else:
+        total = total_km
+        avg = avg_km
+
+    return render_template(
+        "index.html",
+        total=round(total, 2),
+        avg=round(avg, 2),
+        unit=unit
     )
 
 if __name__ == "__main__":
